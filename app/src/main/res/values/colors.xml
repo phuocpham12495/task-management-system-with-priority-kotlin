@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background colors — tương ứng Color(30,30,36) và Color(40,40,50) trong Java Desktop -->
+    <color name="bg_primary">#1E1E24</color>
+    <color name="bg_surface">#28283A</color>
+    <color name="bg_header">#25252E</color>
+    <color name="bg_card">#28283A</color>
+
+    <!-- Priority colors — giống hệt CSS variables trong phiên bản Java/React -->
+    <color name="priority_high">#EF4444</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_low">#10B981</color>
+
+    <!-- Priority badge colors -->
+    <color name="badge_high_bg">#FEE2E2</color>
+    <color name="badge_high_fg">#EF4444</color>
+    <color name="badge_medium_bg">#FEF3C7</color>
+    <color name="badge_medium_fg">#D97706</color>
+    <color name="badge_low_bg">#D1FAE5</color>
+    <color name="badge_low_fg">#059669</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_secondary">#6B7280</color>
+
+    <!-- Primary action color — tương ứng -primary: #3b82f6 -->
+    <color name="primary">#3B82F6</color>
+    <color name="primary_dark">#2563EB</color>
+
+    <!-- Border/Input colors -->
+    <color name="border">#37374E</color>
+    <color name="input_bg">#32323C</color>
+    <color name="input_border">#4B4B5A</color>
+
+    <!-- Legacy -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

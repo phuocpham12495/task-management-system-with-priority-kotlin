@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Task Manager</string>
+    <string name="app_subtitle">Quản lý công việc theo độ ưu tiên</string>
+    <string name="add_task">Thêm Task mới</string>
+    <string name="edit_task">Chỉnh sửa Task</string>
+    <string name="delete_task">Xóa Task</string>
+    <string name="confirm_delete">Bạn có chắc muốn xóa task này?</string>
+    <string name="no_tasks">Chưa có task nào, hãy thêm mới!</string>
+    <string name="no_tasks_subtitle">Danh sách công việc của bạn đang trống.</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_priority">Độ ưu tiên</string>
+    <string name="filter_status">Trạng thái</string>
+    <string name="sort_by">Sắp xếp</string>
+    <string name="sort_order">Thứ tự</string>
+    <string name="clear_filters">Xóa bộ lọc</string>
+    <string name="title_hint">Tiêu đề công việc…</string>
+    <string name="description_hint">Mô tả (tùy chọn)</string>
+    <string name="due_date_hint">yyyy-MM-ddTHH:mm (ví dụ: 2026-01-15T09:00)</string>
+    <string name="btn_save">Lưu Task</string>
+    <string name="btn_update">Cập nhật</string>
+    <string name="btn_cancel">Hủy</string>
+</resources>
